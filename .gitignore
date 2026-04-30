@@ -1,0 +1,44 @@
+# Data and outputs — never commit these
+data/
+!data/.gitkeep
+
+# Per-iceberg project outputs
+projects/iceberg_*/
+
+# Keep the empty projects/ folder in the repo
+!projects/.gitkeep
+
+logs/
+
+# Large binary files
+*.ply
+*.ckpt
+*.bin
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
